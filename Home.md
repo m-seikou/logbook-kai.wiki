@@ -1,4 +1,5 @@
-Welcome to the logbook-kai wiki!
+# ビルドできるまでにやったこと
+
 /pon.xml のコメントにある通り
 
 ```bash
