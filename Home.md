@@ -11,3 +11,10 @@ mvn install:install-file -Dfile="lib/LZMA.jar" -DgroupId=LZMA -DartifactId=LZMA 
 ```
 
 javafx がいる。
+->openjdkからoracleのjdkに。
+
+### sshのX11フォワードでやってみる
+
+ものすごく遅い。
+
+### NFSでログディレクトリをマウント
