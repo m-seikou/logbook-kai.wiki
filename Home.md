@@ -14,6 +14,7 @@ windowsはnfsをマウントした場合、ファイルシステムの文字コ�
 ## ワンライナー
 
 ```bash
-tail -n200 -f log-remote/battleResultLog.csv | awk -N -F, '/ラバウル.*出撃/{printf "\n" $1 " 出撃"}
-/ラバウル.*ボス/{printf " " $5 " " $6 " " $14}'
+tail -n200 -f log-remote/battleResultLog.csv | awk -N -F, '/ラバウル.*出撃/{printf "\n" $1 " 出撃 ";next}
+/ラバウル.*ボス/{printf " " $5 " " $6 " " $14;next}
+{printf "."}'
 ```
